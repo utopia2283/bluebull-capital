@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blue Bull Capital · Pitch Deck</title>
+<link rel="stylesheet" href="../../html-ppt-skill/assets/fonts.css">
+<link rel="stylesheet" href="../../html-ppt-skill/assets/base.css">
+<link rel="stylesheet" href="../../html-ppt-skill/assets/animations/animations.css">
+<style>
+:root{
+  --bg:#06091c;--bg-soft:#0a1130;--surface:rgba(255,255,255,.05);--surface-2:rgba(255,255,255,.08);
+  --border:rgba(180,220,255,.14);--border-strong:rgba(180,220,255,.28);
+  --text-1:#e8f0ff;--text-2:#b4c4e4;--text-3:#6a7a9e;
+  --accent:#5ef2c6;--accent-2:#7aa2ff;--accent-3:#c984ff;
+  --good:#5ef2c6;--warn:#ffd27a;--bad:#ff8ab0;
+  --grad:linear-gradient(135deg,#5ef2c6,#7aa2ff 50%,#c984ff);
+  --grad-soft:linear-gradient(135deg,rgba(94,242,198,.2),rgba(201,132,255,.2));
+  --radius:20px;--radius-sm:14px;--radius-lg:28px;
+  --shadow:0 20px 60px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.08);
+  --shadow-lg:0 30px 80px rgba(0,0,0,.55);
+  --font-sans:'Inter','Noto Sans SC',sans-serif;
+}
+body{background:
+  radial-gradient(60% 50% at 20% 10%,rgba(94,242,198,.35),transparent 70%),
+  radial-gradient(55% 50% at 80% 20%,rgba(122,162,255,.32),transparent 70%),
+  radial-gradient(70% 60% at 50% 100%,rgba(201,132,255,.3),transparent 70%),
+  #06091c}
+.card{backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px}
+.gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.cover-bg{position:absolute;inset:0;background:radial-gradient(50% 60% at 30% 40%,rgba(94,242,198,.2),transparent 70%),radial-gradient(50% 50% at 75% 30%,rgba(122,162,255,.2),transparent 70%),radial-gradient(60% 60% at 50% 90%,rgba(201,132,255,.15),transparent 70%)}
+.cover-blob{position:absolute;width:700px;height:700px;right:-150px;top:-200px;background:radial-gradient(circle,rgba(94,242,198,.12),transparent 70%);border-radius:50%;filter:blur(80px)}
+.cover-blob2{position:absolute;width:400px;height:400px;left:-50px;bottom:100px;background:radial-gradient(circle,rgba(201,132,255,.1),transparent 70%);border-radius:50%;filter:blur(60px)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.kicker{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.1em;text-transform:uppercase}
+h1.title,.h1{font-size:72px;line-height:1.05;font-weight:800;letter-spacing:-.03em;margin:0 0 20px;color:var(--text-1)}
+h2.title,.h2{font-size:48px;line-height:1.1;font-weight:700;letter-spacing:-.025em;margin:0 0 16px;color:var(--text-1)}
+.h3{font-size:28px;font-weight:600;color:var(--text-1)}
+.h4{font-size:20px;font-weight:600;color:var(--text-1)}
+.lede{font-size:20px;color:var(--text-2);line-height:1.6;max-width:700px}
+.dim{color:var(--text-3);font-size:15px}
+.big-stat{font-size:88px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--accent)}
+.big-stat-label{font-size:16px;color:var(--text-2);margin-top:8px;font-weight:500}
+.mt-s{margin-top:16px}
+.mt-m{margin-top:28px}
+.mt-l{margin-top:44px}
+.section-num{font-size:120px;font-weight:800;color:rgba(94,242,198,.08);position:absolute;top:40px;right:60px;line-height:1}
+.num-tag{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+.deck-footer{position:absolute;bottom:40px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--text-3)}
+.icon-circle{width:56px;height:56px;border-radius:16px;background:rgba(94,242,198,.12);border:1px solid rgba(94,242,198,.2);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}
+.highlight-box{background:linear-gradient(135deg,rgba(94,242,198,.1),rgba(122,162,255,.1));border:1px solid rgba(94,242,198,.2);border-radius:var(--radius);padding:28px;margin-top:24px}
+.tag-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.tag{background:rgba(94,242,198,.1);border:1px solid rgba(94,242,198,.25);border-radius:6px;padding:4px 12px;font-size:12px;color:var(--accent);font-weight:500}
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;margin-bottom:12px}
+.faq-q{font-size:15px;font-weight:600;color:var(--accent);margin:0 0 8px}
+.faq-a{font-size:14px;color:var(--text-2);margin:0;line-height:1.6}
+table.basic-table{width:100%;border-collapse:collapse;margin-top:20px}
+table.basic-table th,table.basic-table td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--border);font-size:14px}
+table.basic-table th{color:var(--accent);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+table.basic-table td{color:var(--text-2)}
+table.basic-table tr:last-child td{border-bottom:none}
+.hero-stat{text-align:center;padding:28px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
+.hero-num{font-size:64px;font-weight:800;color:var(--accent);line-height:1}
+.hero-label{font-size:14px;color:var(--text-3);margin-top:8px}
+.flow-chart{display:flex;align-items:center;gap:12px;margin-top:32px;flex-wrap:wrap}
+.flow-step{flex:1;min-width:120px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;text-align:center}
+.flow-arrow{font-size:20px;color:var(--accent);flex:none}
+.partner-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;text-align:center}
+.partner-avatar{width:72px;height:72px;border-radius:50%;background:var(--grad);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#fff}
+.partner-card h4{font-size:16px;margin:0 0 4px}
+.partner-role{font-size:12px;color:var(--accent);font-weight:500;margin-bottom:10px}
+.partner-card p{font-size:12px;color:var(--text-3);margin:0;line-height:1.5}
+.slide{padding:72px 96px;overflow:hidden}
+</style>
+</head>
+<body class="tpl-pitch-deck">
+<div class="deck">
+
+<!-- ═══════════════════════════════════════════ SLIDE 1: COVER ═══════════════════════════════════════════ -->
+<section class="slide is-active" data-title="Cover">
+  <div class="cover-bg"></div>
+  <div class="cover-blob"></div>
+  <div class="cover-blob2"></div>
+  <div style="position:absolute;top:56px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center">
+    <div>
+      <span style="font-size:26px;font-weight:800;color:var(--text-1)">Blue Bull</span>
+      <span style="font-size:26px;font-weight:300;color:var(--accent)"> Capital</span>
+    </div>
+    <span style="font-size:13px;color:var(--text-3)">PITCH DECK · CONFIDENTIAL · 2026</span>
+  </div>
+  <div style="position:relative;top:60px;max-width:800px">
+    <h1 class="h1 anim-fade-up" style="font-size:80px">
+      不良資產<br>
+      <span class="gradient-text">收購基金 I</span>
+    </h1>
+    <p style="font-size:22px;color:var(--text-2);margin-top:24px;line-height:1.6">
+      1–2折接手不良資產 \| 12個月退出週期 \| AI驅動估值<br>
+      三位一體專業團隊 \| 優先抵押品保障
+    </p>
+    <div style="margin-top:40px;display:flex;gap:16px;align-items:center">
+      <div style="background:linear-gradient(135deg,rgba(94,242,198,.2),rgba(122,162,255,.15));border:1px solid rgba(94,242,198,.3);border-radius:99px;padding:12px 28px">
+        <span style="font-size:20px;font-weight:700;color:var(--accent)">目標集資 HK$5,000萬</span>
+      </div>
+      <div style="padding:12px 28px">
+        <span style="font-size:14px;color:var(--text-3)">基金架構：SFC註冊OFC · Richwood Fund I</span>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · Confidential</span>
+    <span class="slide-number" data-current="1" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 2: THE OPPORTUNITY ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Opportunity">
+  <span class="section-num">01</span>
+  <p class="num-tag">THE OPPORTUNITY</p>
+  <h2 class="h2">不良資產：<br><span class="gradient-text">全球最大非對稱投資機會</span></h2>
+
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px">
+    <div class="hero-stat">
+      <div class="hero-num" style="font-size:48px">3.2T</div>
+      <div class="hero-label">全球NPL總量（美元）</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-num" style="font-size:48px;color:var(--warn)">1–2折</div>
+      <div class="hero-label">不良資產收購價</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-num" style="font-size:48px">12月</div>
+      <div class="hero-label">預計投資週期</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-num" style="font-size:48px;color:var(--bad)">20%+</div>
+      <div class="hero-label">目標年度回報</div>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px">
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px">
+      <h4 style="margin:0 0 14px;font-size:16px">🌏 為什麼是現在？</h4>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--accent);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">全球利率見頂，資產價格調整至低位</span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--accent);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">銀行巴塞爾III壓力下低價剝離NPL</span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--accent);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">中港地產市場調整創造大量抵押品</span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--accent);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">政策支持不良資產市場化</span>
+        </div>
+      </div>
+    </div>
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px">
+      <h4 style="margin:0 0 14px;font-size:16px">💡 核心邏輯</h4>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--warn);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">不良資產 ≠ 垃圾資產，是「折讓資產」</span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--warn);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">抵押品估值1億，收購價只需1-2千萬</span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--warn);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">12個月內通過處置/再融資實現退出</span>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <span style="color:var(--warn);font-size:18px">→</span>
+          <span style="font-size:14px;color:var(--text-2)">成功案例：內地AMC平均年化回報25%+</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 不良資產市場機遇</span>
+    <span class="slide-number" data-current="2" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 3: THE SOLUTION ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Solution">
+  <span class="section-num">02</span>
+  <p class="num-tag">THE SOLUTION</p>
+  <h2 class="h2">Blue Bull Capital<br><span class="gradient-text">= 不良資產 × AI × 三位專業團隊</span></h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:36px">
+    <div>
+      <p style="font-size:16px;color:var(--text-2);margin-bottom:20px">我們用AI重新定義不良資產收購，效率比傳統方式快10倍：</p>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:24px;flex:none">🤖</span>
+          <div>
+            <h5 style="margin:0 0 4px;font-size:15px">AI抵押品估值系統</h5>
+            <p class="dim" style="margin:0;font-size:13px">大數據+ML模型，24小時內完成估值，準確率比傳統方式高40%。</p>
+          </div>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:24px;flex:none">📡</span>
+          <div>
+            <h5 style="margin:0 0 4px;font-size:15px">實時風險監控</h5>
+            <p class="dim" style="margin:0;font-size:13px">AI實時追蹤抵押品狀態、宏觀經濟指標，行業/地區風險自動預警。</p>
+          </div>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:24px;flex:none">⚡</span>
+          <div>
+            <h5 style="margin:0 0 4px;font-size:15px">智能處置優化</h5>
+            <p class="dim" style="margin:0;font-size:13px">AI模擬最佳退出策略，拍賣/再融資談判更有底氣，利潤最大化。</p>
+          </div>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:24px;flex:none">🔗</span>
+          <div>
+            <h5 style="margin:0 0 4px;font-size:15px">區塊鏈資產追蹤</h5>
+            <p class="dim" style="margin:0;font-size:13px">所有抵押品狀態區塊鏈上鏈，不可篡改，投資者隨時查閱。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <p style="font-size:16px;color:var(--text-2);margin-bottom:20px">三位一體的專業團隊，目前市場無直接競爭對手：</p>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px">
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:8px">
+            <span style="font-size:24px">🏦</span>
+            <div>
+              <strong style="font-size:14px">合作夥伴 A</strong>
+              <span style="font-size:12px;color:var(--accent);margin-left:8px">不良資產專家</span>
+            </div>
+          </div>
+          <p class="dim" style="margin:0;font-size:12px">安曼長期合作夥伴，20年+ NPL交易經驗，深度行业网络</p>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px">
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:8px">
+            <span style="font-size:24px">📈</span>
+            <div>
+              <strong style="font-size:14px">合作夥伴 B</strong>
+              <span style="font-size:12px;color:var(--accent);margin-left:8px">基金高管</span>
+            </div>
+          </div>
+          <p class="dim" style="margin:0;font-size:12px">大型基金公司高管，管理數十億美元，擁有豐富機構投資者網絡</p>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px">
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:8px">
+            <span style="font-size:24px">🤖</span>
+            <div>
+              <strong style="font-size:14px">合作夥伴 C</strong>
+              <span style="font-size:12px;color:var(--accent);margin-left:8px">AI應用協會會長</span>
+            </div>
+          </div>
+          <p class="dim" style="margin:0;font-size:12px">AI權威，為基金提供核心技術壁壘，估值/風險/處置全面AI化</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 核心差異化</span>
+    <span class="slide-number" data-current="3" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 4: HOW IT WORKS ═══════════════════════════════════════════ -->
+<section class="slide" data-title="How It Works">
+  <span class="section-num">03</span>
+  <p class="num-tag">HOW IT WORKS</p>
+  <h2 class="h2">投資流程<br><span class="gradient-text">從篩選到退出</span></h2>
+
+  <div class="flow-chart">
+    <div class="flow-step" style="min-width:100px">
+      <div style="font-size:28px;margin-bottom:10px">🔍</div>
+      <h5 style="font-size:13px;margin:0 0 6px">項目篩選</h5>
+      <p class="dim" style="font-size:11px;margin:0">AI初篩<br>渠道：銀行、AMC</p>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step" style="min-width:100px">
+      <div style="font-size:28px;margin-bottom:10px">📊</div>
+      <h5 style="font-size:13px;margin:0 0 6px">AI估值</h5>
+      <p class="dim" style="font-size:11px;margin:0">抵押品評估<br>LTV分析</p>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step" style="min-width:100px">
+      <div style="font-size:28px;margin-bottom:10px">🏢</div>
+      <h5 style="font-size:13px;margin:0 0 6px">盡職調查</h5>
+      <p class="dim" style="font-size:11px;margin:0">實地考察<br>法律/財務審計</p>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step" style="min-width:100px">
+      <div style="font-size:28px;margin-bottom:10px">⚖️</div>
+      <h5 style="font-size:13px;margin:0 0 6px">投資決策</h5>
+      <p class="dim" style="font-size:11px;margin:0">投資委員會<br>多維度評審</p>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step" style="min-width:100px">
+      <div style="font-size:28px;margin-bottom:10px">🔧</div>
+      <h5 style="font-size:13px;margin:0 0 6px">資產管理</h5>
+      <p class="dim" style="font-size:11px;margin:0">AI主動管理<br>定期監控</p>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step" style="min-width:100px">
+      <div style="font-size:28px;margin-bottom:10px">💵</div>
+      <h5 style="font-size:13px;margin:0 0 6px">成功退出</h5>
+      <p class="dim" style="font-size:11px;margin:0">再融資/拍賣<br>分配回報</p>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px">
+    <div style="background:linear-gradient(135deg,rgba(94,242,198,.08),rgba(122,162,255,.05));border:1px solid rgba(94,242,198,.15);border-radius:var(--radius);padding:24px">
+      <h4 style="margin:0 0 12px;font-size:15px;color:var(--accent)">退出策略</h4>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">拍賣處置（最快的退出方式）</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">再融資（持有期間的的被動退出）</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">債轉股（針對有重組潛力的資產）</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">直接出售（機構投資者對接）</span>
+        </div>
+      </div>
+    </div>
+    <div style="background:linear-gradient(135deg,rgba(201,132,255,.08),rgba(122,162,255,.05));border:1px solid rgba(201,132,255,.15);border-radius:var(--radius);padding:24px">
+      <h4 style="margin:0 0 12px;font-size:15px;color:var(--accent-3)">目標抵押品類型</h4>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">住宅房產抵押（NPL，按揭不良）</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">商業房產抵押（寫字樓、商場、工廠）</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">上市公司股票質押</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="font-size:16px">→</span>
+          <span style="font-size:13px;color:var(--text-2)">應收賬款/貿易金融資產</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 投資流程</span>
+    <span class="slide-number" data-current="4" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 5: RETURNS ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Returns">
+  <span class="section-num">04</span>
+  <p class="num-tag">RETURN MATHEMATICS</p>
+  <h2 class="h2">投資回報<br><span class="gradient-text">例說明</span></h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:32px">
+    <div>
+      <p style="font-size:15px;color:var(--text-2);margin-bottom:16px">假設場景：收購面值HK$1億的房產抵押不良貸款</p>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px">
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span class="dim">收購價（2折）</span>
+          <strong>HK$2,000萬</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span class="dim">管理費（2% p.a. × 1年）</span>
+          <strong>-HK$40萬</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span class="dim">處置成本</span>
+          <strong>-HK$200萬</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span class="dim">表現費（30% 超額收益）</span>
+          <strong>-HK$1,080萬</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;align-items:center">
+          <span style="font-weight:600;color:var(--accent)">LP淨收益</span>
+          <strong style="font-size:20px;color:var(--accent)">HK$2,520萬</strong>
+        </div>
+      </div>
+      <div style="margin-top:16px;padding:16px;background:rgba(94,242,198,.08);border:1px solid rgba(94,242,198,.2);border-radius:var(--radius);text-align:center">
+        <div style="font-size:36px;font-weight:800;color:var(--accent)">+126%</div>
+        <p style="margin:0;font-size:13px;color:var(--text-2)">LP年度淨回報率（保守估計）</p>
+      </div>
+    </div>
+    <div>
+      <p style="font-size:15px;color:var(--text-2);margin-bottom:16px">基金層面的費用與分配：</p>
+      <table class="basic-table" style="margin-top:0">
+        <tr><th>項目</th><th>說明</th></tr>
+        <tr><td>管理費</td><td>每年 2% (按NAV計算)</td></tr>
+        <tr><td>表現費</td><td>LP淨利潤的30%</td></tr>
+        <tr><td>認購費</td><td>認購額的1%（分銷商收取）</td></tr>
+        <tr><td>最低投資</td><td>HK$20萬</td></tr>
+        <tr><td>鎖定期</td><td>12個月（基金封閉期）</td></tr>
+        <tr><td>贖回窗口</td><td>季度贖回（需30天通知）</td></tr>
+      </table>
+      <div style="margin-top:20px;padding:16px;background:rgba(255,210,122,.08);border:1px solid rgba(255,210,122,.2);border-radius:var(--radius)">
+        <p style="margin:0;font-size:13px;color:var(--text-2)">
+          <strong style="color:var(--warn)">注意：</strong>以上為假設案例說明，僅用於解釋費用結構。實際回報取決於具體投資項目的表現。過往表現不代表未來回報。
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 投資回報說明（假設案例）</span>
+    <span class="slide-number" data-current="5" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 6: CAPITAL SAFETY ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Capital Safety">
+  <span class="section-num">05</span>
+  <p class="num-tag">CAPITAL SAFETY</p>
+  <h2 class="h2">資金安全<br><span class="gradient-text">多層保護機制</span></h2>
+
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px">
+    <div class="card" style="text-align:center">
+      <div style="font-size:48px;margin-bottom:16px">🛡️</div>
+      <h4 style="font-size:17px;margin:0 0 10px">抵押品優先受償</h4>
+      <p class="dim" style="margin:0;font-size:13px">所有投資均有足額抵押品覆蓋（抵押品估值>LTV 70%）。清算時，LP投資者本金優先於GP/管理人受償。</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <div style="font-size:48px;margin-bottom:16px">📊</div>
+      <h4 style="font-size:17px;margin:0 0 10px">AI實時風險監控</h4>
+      <p class="dim" style="margin:0;font-size:13px">抵押品價值動態追蹤，宏觀經濟指標實時預警。抵押品LTV超過75%即自動預警，触发投後管理行動。</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <div style="font-size:48px;margin-bottom:16px">⚖️</div>
+      <h4 style="font-size:17px;margin:0 0 10px">法律結構保障</h4>
+      <p class="dim" style="margin:0;font-size:13px">SFC註冊OFC，獨立托管行，季度獨立審計。所有投資決策需投資委員會批准。</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <div style="font-size:48px;margin-bottom:16px">🔄</div>
+      <h4 style="font-size:17px;margin:0 0 10px">組合分散</h4>
+      <p class="dim" style="margin:0;font-size:13px">單筆投資上限10%，行業/地區/抵押品類型多重分散。任何單一資產的損失不會影響整體本金安全。</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <div style="font-size:48px;margin-bottom:16px">📋</div>
+      <h4 style="font-size:17px;margin:0 0 10px">嚴格盡職調查</h4>
+      <p class="dim" style="margin:0;font-size:13px">每筆資產通過獨立法律、財務、技術三方審計。不接受口頭擔保或估值不清晰的資產。</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <div style="font-size:48px;margin-bottom:16px">💧</div>
+      <h4 style="font-size:17px;margin:0 0 10px">優先/劣後結構</h4>
+      <p class="dim" style="margin:0;font-size:13px">可選優先/夾層/劣後份額，優先份額LP在劣後份額之前收回本金+收益，風險分層更清晰。</p>
+    </div>
+  </div>
+
+  <div style="margin-top:24px;padding:20px;background:rgba(94,242,198,.06);border:1px solid rgba(94,242,198,.15);border-radius:var(--radius);text-align:center">
+    <p style="margin:0;font-size:15px;color:var(--text-2)">
+      <strong style="color:var(--accent)">底線：</strong>即使在最壞情況下（房價下跌30% + 延遲退出18個月），優先份額LP的本金仍然受到抵押品價值的保護。
+    </p>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 資金安全保障</span>
+    <span class="slide-number" data-current="6" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 7: INVESTOR FAQ ═══════════════════════════════════════════ -->
+<section class="slide" data-title="FAQ">
+  <span class="section-num">06</span>
+  <p class="num-tag">INVESTOR FAQ</p>
+  <h2 class="h2">投資者常見問題<br><span class="gradient-text">與標準答案</span></h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px">
+    <div class="faq-item">
+      <p class="faq-q">Q: 資金如何保證安全？</p>
+      <p class="faq-a">A: 基金所有投資均有足額抵押品覆蓋（抵押品估值/LTV≥70%）。LP投資者在清算時優先於GP受償。抵押品由獨立托管行持有，AI系統實時監控抵押品價值波動。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Q: 如何保證投資回報？</p>
+      <p class="faq-a">A: 我們不做「保證回報」的承諾（監管禁止），但我們有明確的回報機制：(1) 收購價1-2折，安全邊際高；(2) 抵押品估值緩沖即使房價跌30%仍有盈利空間；(3) 12個月退出週期明確；(4) AI優化處置策略，最大化退出價值。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Q: 投資者需要具備什麼條件？</p>
+      <p class="faq-a">A: 根據SFC規定，本基金僅面向「資深投資者」(SI，年收入HK$100萬+或資產HK$800萬+)或「專業投資者」(PI，資產HK$4,000萬+)。最低投資額為HK$20萬。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Q: 如果項目虧損怎麼辦？</p>
+      <p class="faq-a">A: 抵押品會被處置用於歸還LP本金。優先份額LP在劣後份額之前分配。GP跟投劣後份額，先承受虧損，最大程度保護LP利益。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Q: 贖回流動性如何安排？</p>
+      <p class="faq-a">A: 12個月封閉期後，投資者可在每季度贖回窗口（30天通知期）申請贖回。基金保留延期贖回權利以應對特殊市場情況。</p>
+    </div>
+    <div class="faq-item">
+      <p class="faq-q">Q: 為什麼你們比其他NPL基金好？</p>
+      <p class="faq-a">A: 三個原因：(1) AI驅動的估值和風險管理，效率比傳統方式快10倍；(2) 安曼合作夥伴的深度行業網絡，優先獲取優質項目；(3) 合作夥伴B的機構投資者關係，確保資金來源穩定。</p>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 投資者FAQ</span>
+    <span class="slide-number" data-current="7" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 8: FUND TERMS ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Fund Terms">
+  <span class="section-num">07</span>
+  <p class="num-tag">FUND TERMS</p>
+  <h2 class="h2">基金條款<br><span class="gradient-text">概要</span></h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px">
+    <div>
+      <table class="basic-table" style="margin-top:0">
+        <tr><th colspan="2" style="color:var(--accent);font-size:13px">基本信息</th></tr>
+        <tr><td>基金名稱</td><td>Blue Bull Capital 不良資產收購基金 I</td></tr>
+        <tr><td>法律形式</td><td>SFC註冊私人OFC（Richwood Fund I）</td></tr>
+        <tr><td>目標集資</td><td style="color:var(--accent);font-weight:600">HK$5,000萬</td></tr>
+        <tr><td>最低投資額</td><td>HK$20萬</td></tr>
+        <tr><td>投資者資格</td><td>資深投資者(SI) / 專業投資者(PI)</td></tr>
+      </table>
+      <table class="basic-table" style="margin-top:16px">
+        <tr><th colspan="2" style="color:var(--accent);font-size:13px">費用結構</th></tr>
+        <tr><td>管理費</td><td style="color:var(--accent)">每年 2%</td></tr>
+        <tr><td>表現費</td><td style="color:var(--accent)">LP淨利潤 30%</td></tr>
+        <tr><td>認購費</td><td>認購額 1%（分銷商收取）</td></tr>
+        <tr><td>建立費</td><td>NAV 0.5%（一次性）</td></tr>
+      </table>
+    </div>
+    <div>
+      <table class="basic-table" style="margin-top:0">
+        <tr><th colspan="2" style="color:var(--accent);font-size:13px">投資條款</th></tr>
+        <tr><td>投資範圍</td><td>大中華區不良資產（抵押品覆蓋）</td></tr>
+        <tr><td>資產類別</td><td>房產、股票、應收賬款等</td></tr>
+        <tr><td>單筆上限</td><td>基金規模10%</td></tr>
+        <tr><td>投資週期</td><td>預計 12個月</td></tr>
+        <tr><td>投資決策</td><td>投資委員會審批</td></tr>
+      </table>
+      <table class="basic-table" style="margin-top:16px">
+        <tr><th colspan="2" style="color:var(--accent);font-size:13px">流動性條款</th></tr>
+        <tr><td>鎖定期</td><td style="color:var(--warn)">12個月</td></tr>
+        <tr><td>贖回窗口</td><td>每季度結束後30天通知</td></tr>
+        <tr><td>贖回限制</td><td>單季度不超過基金規模20%</td></tr>
+        <tr><td>估值</td><td>季度獨立估值</td></tr>
+      </table>
+      <div style="margin-top:16px;padding:16px;background:rgba(94,242,198,.06);border:1px solid rgba(94,242,198,.15);border-radius:var(--radius)">
+        <p style="margin:0;font-size:13px;color:var(--text-2)">
+          <strong style="color:var(--accent)">結構特點：</strong>可選優先/夾層/劣後份額，投資者自由選擇風險收益級別。
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 基金條款概要（完整條款見PPM）</span>
+    <span class="slide-number" data-current="8" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 9: USE OF FUNDS ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Use of Funds">
+  <span class="section-num">08</span>
+  <p class="num-tag">USE OF PROCEEDS</p>
+  <h2 class="h2">資金用途<br><span class="gradient-text">與投資組合配置</span></h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:32px">
+    <div>
+      <p style="font-size:15px;color:var(--text-2);margin-bottom:16px">假設成功集資HK$5,000萬：</p>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px">
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span>不良資產收購（直接投資）</span>
+          <strong style="color:var(--accent)">~HK$4,000萬（80%）</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span>儲備流動資金（托管行）</span>
+          <strong>~HK$600萬（12%）</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)">
+          <span>AI系統/技術建設</span>
+          <strong>~HK$200萬（4%）</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;padding:10px 0">
+          <span>運營/法律/合規費用</span>
+          <strong>~HK$200萬（4%）</strong>
+        </div>
+      </div>
+      <div style="margin-top:20px;padding:16px;background:rgba(94,242,198,.06);border:1px solid rgba(94,242,198,.15);border-radius:var(--radius)">
+        <p style="margin:0;font-size:13px;color:var(--text-2)">
+          <strong style="color:var(--accent)">80%直接投資比例</strong>高於行業平均水平（通常65-70%），
+          因為我們的運營成本低（AI自動化），可以將更多資金投入產生回報的資產。
+        </p>
+      </div>
+    </div>
+    <div>
+      <p style="font-size:15px;color:var(--text-2);margin-bottom:16px">預期portfolio配置：</p>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;gap:12px;align-items:center;padding:14px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
+          <span style="font-size:24px">🏠</span>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <strong style="font-size:14px">住宅房產抵押</strong>
+              <span style="color:var(--accent);font-weight:600">40%</span>
+            </div>
+            <div style="height:4px;background:var(--surface-2);border-radius:2px;margin-top:6px">
+              <div style="height:4px;width:40%;background:var(--grad);border-radius:2px"></div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;align-items:center;padding:14px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
+          <span style="font-size:24px">🏢</span>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <strong style="font-size:14px">商業房產抵押</strong>
+              <span style="color:var(--accent);font-weight:600">30%</span>
+            </div>
+            <div style="height:4px;background:var(--surface-2);border-radius:2px;margin-top:6px">
+              <div style="height:4px;width:30%;background:var(--grad);border-radius:2px"></div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;align-items:center;padding:14px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
+          <span style="font-size:24px">📈</span>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <strong style="font-size:14px">上市公司股票質押</strong>
+              <span style="color:var(--accent);font-weight:600">20%</span>
+            </div>
+            <div style="height:4px;background:var(--surface-2);border-radius:2px;margin-top:6px">
+              <div style="height:4px;width:20%;background:var(--grad);border-radius:2px"></div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;align-items:center;padding:14px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
+          <span style="font-size:24px">💼</span>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <strong style="font-size:14px">應收賬款/其他</strong>
+              <span style="color:var(--accent);font-weight:600">10%</span>
+            </div>
+            <div style="height:4px;background:var(--surface-2);border-radius:2px;margin-top:6px">
+              <div style="height:4px;width:10%;background:var(--grad);border-radius:2px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 資金用途與配置</span>
+    <span class="slide-number" data-current="9" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 10: TIMELINE ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Timeline">
+  <span class="section-num">09</span>
+  <p class="num-tag">ROADMAP</p>
+  <h2 class="h2">發展時間表<br><span class="gradient-text">由現在到集資完成</span></h2>
+
+  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:40px;position:relative">
+    <div style="position:absolute;top:28px;left:0;right:0;height:3px;background:var(--border);z-index:0"></div>
+    <div style="position:absolute;top:28px;left:0;width:16.6%;height:3px;background:var(--grad);z-index:1;border-radius:2px"></div>
+
+    <div style="position:relative;z-index:2;text-align:center">
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:24px">📋</div>
+      <h5 style="font-size:13px;margin:0 0 4px">Month 1</h5>
+      <p style="font-size:11px;color:var(--text-3);margin:0">法律/合規準備<br>PPM起草<br>合作協議</p>
+    </div>
+    <div style="position:relative;z-index:2;text-align:center">
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:24px">🏛️</div>
+      <h5 style="font-size:13px;margin:0 0 4px">Month 2</h5>
+      <p style="font-size:11px;color:var(--text-3);margin:0">SFC溝通<br>托管行確定<br>銀行開戶</p>
+    </div>
+    <div style="position:relative;z-index:2;text-align:center">
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:24px">📢</div>
+      <h5 style="font-size:13px;margin:0 0 4px">Month 3</h5>
+      <p style="font-size:11px;color:var(--text-3);margin:0">PPM定稿<br>啟動集資<br>首輪投資者會議</p>
+    </div>
+    <div style="position:relative;z-index:2;text-align:center">
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:24px">💰</div>
+      <h5 style="font-size:13px;margin:0 0 4px">Month 4–5</h5>
+      <p style="font-size:11px;color:var(--text-3);margin:0">路演<br>投資者盡調<br>認購談判</p>
+    </div>
+    <div style="position:relative;z-index:2;text-align:center">
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:24px">🎯</div>
+      <h5 style="font-size:13px;margin:0 0 4px">Month 6</h5>
+      <p style="font-size:11px;color:var(--text-3);margin:0">首個項目close<br>HK$5,000萬達標<br>正式投資</p>
+    </div>
+    <div style="position:relative;z-index:2;text-align:center">
+      <div style="width:56px;height:56px;border-radius:50%;background:var(--accent);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:24px">🚀</div>
+      <h5 style="font-size:13px;margin:0 0 4px">Month 7–18</h5>
+      <p style="font-size:11px;color:var(--text-3);margin:0">積極投資管理<br>季度投資者報告<br>首批退出</p>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px">
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px">
+      <h4 style="margin:0 0 12px;font-size:14px;color:var(--accent)">合作夥伴B的機構網絡支援</h4>
+      <p class="dim" style="margin:0;font-size:13px">合作夥伴B的機構投資者關係團隊將直接對接家族辦公室、養老金、高净值個人渠道，大幅降低分銷成本和時間。</p>
+    </div>
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px">
+      <h4 style="margin:0 0 12px;font-size:14px;color:var(--accent)">安曼合作夥伴的項目支援</h4>
+      <p class="dim" style="margin:0;font-size:13px">安曼合作夥伴已建立不良資產項目管道，預計可在基金成立後3個月內完成首批項目篩選和收購。</p>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 發展時間表</span>
+    <span class="slide-number" data-current="10" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 11: WHY INVEST NOW ═══════════════════════════════════════════ -->
+<section class="slide" data-title="Why Now">
+  <span class="section-num">10</span>
+  <p class="num-tag">WHY NOW</p>
+  <h2 class="h2">為什麼現在是<br><span class="gradient-text">進場的最佳時機？</span></h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px">
+    <div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:28px;flex:none">1</span>
+          <div>
+            <h5 style="margin:0 0 6px;font-size:15px">利率週期轉向</h5>
+            <p class="dim" style="margin:0;font-size:13px">美聯儲加息見頂，資產價格調整創造低位進場窗口。2024-2025年是布局不良資產的歷史性時間窗口。</p>
+          </div>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:28px;flex:none">2</span>
+          <div>
+            <h5 style="margin:0 0 6px;font-size:15px">銀行拋售壓力</h5>
+            <p class="dim" style="margin:0;font-size:13px">巴塞爾III實施在即，銀行被迫低價剝離不良資產組合，議價空間前所未有。</p>
+          </div>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:28px;flex:none">3</span>
+          <div>
+            <h5 style="margin:0 0 6px;font-size:15px">地產市場調整</h5>
+            <p class="dim" style="margin:0;font-size:13px">中港房地產持續調整，抵押品價格回到2015-2017年水平，性價比凸顯。</p>
+          </div>
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start">
+          <span style="font-size:28px;flex:none">4</span>
+          <div>
+            <h5 style="margin:0 0 6px;font-size:15px">政策支持</h5>
+            <p class="dim" style="margin:0;font-size:13px">內地不良資產市場化加速，外資參與渠道不斷拓寬，政策紅利持續釋放。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div style="background:linear-gradient(135deg,rgba(94,242,198,.12),rgba(122,162,255,.08));border:1px solid rgba(94,242,198,.2);border-radius:var(--radius);padding:28px;text-align:center;margin-bottom:20px">
+        <div style="font-size:80px;font-weight:800;color:var(--accent);line-height:1">4.8T</div>
+        <p style="margin:12px 0 0;font-size:15px;color:var(--text-2)">2028年全球NPL市場規模<br><span style="color:var(--accent);font-weight:600">+50% 五年增長</span></p>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;text-align:center">
+        <div style="font-size:36px;font-weight:800;color:var(--accent)">Early Mover Advantage</div>
+        <p style="margin:12px 0 0;font-size:14px;color:var(--text-2)">現在進場的投資者將優先獲得最優質的項目選擇權，並在市場回暖時享受最大漲幅。</p>
+      </div>
+      <div style="margin-top:16px;padding:16px;background:rgba(94,242,198,.06);border:1px solid rgba(94,242,198,.15);border-radius:var(--radius)">
+        <p style="margin:0;font-size:13px;color:var(--text-2);text-align:center">
+          市場從不等人。最佳進場窗口往往稍縱即逝。<br>
+          <strong style="color:var(--accent)">現在行動，鎖定2026-2027年的超額回報。</strong>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="deck-footer">
+    <span>Blue Bull Capital · 為什麼是現在</span>
+    <span class="slide-number" data-current="11" data-total="12"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SLIDE 12: CTA ═══════════════════════════════════════════ -->
+<section class="slide" data-title="CTA">
+  <div class="cover-bg"></div>
+  <div class="cover-blob"></div>
+  <div class="cover-blob2"></div>
+  <span class="section-num" style="color:rgba(94,242,198,.05)">12</span>
+  <div style="position:relative;top:20px">
+    <h2 style="font-size:60px;font-weight:800;color:var(--text-1);margin:0 0 24px">
+      Blue Bull Capital<br>
+      <span class="gradient-text">不良資產收購基金 I</span>
+    </h2>
+    <div style="display:flex;gap:20px;margin-bottom:32px">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-align:center;flex:1">
+        <div style="font-size:28px;font-weight:700;color:var(--accent)">HK$5,000萬</div>
+        <p style="margin:6px 0 0;font-size:12px;color:var(--text-3)">目標集資</p>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-align:center;flex:1">
+        <div style="font-size:28px;font-weight:700;color:var(--accent)">12個月</div>
+        <p style="margin:6px 0 0;font-size:12px;color:var(--text-3)">預計投資週期</p>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-align:center;flex:1">
+        <div style="font-size:28px;font-weight:700;color:var(--accent)">HK$20萬</div>
+        <p style="margin:6px 0 0;font-size:12px;color:var(--text-3)">最低投資額</p>
+      </div>
+    </div>
+    <div style="padding:24px;background:linear-gradient(135deg,rgba(94,242,198,.12),rgba(122,162,255,.08));border:1px solid rgba(94,242,198,.2);border-radius:var(--radius);max-width:600px">
+      <p style="margin:0;font-size:16px;color:var(--text-2)">
+        資金安全 × 非對稱回報 × AI驅動效率 × 三位一體專業團隊<br>
+        <strong style="color:var(--text-1);font-size:18px">不良資產 — 這個時代最被低估的投資機會</strong>
+      </p>
+    </div>
+    <div style="margin-top:28px">
+      <p style="font-size:15px;color:var(--text-3)">
+        聯絡我們：<span style="color:var(--accent)">info@bluebullcapital.hk</span>
+      </p>
+      <p style="font-size:14px;color:var(--text-3);margin-top:8px">
+        香港中環 · 僅限資深投資者
+      </p>
+    </div>
+  </div>
+  <div class="deck-footer" style="color:var(--text-3)">
+    <span>Blue Bull Capital · Confidential · 2026</span>
+    <span class="slide-number" data-current="12" data-total="12"></span>
+  </div>
+</section>
+
+</div>
+<script src="../../html-ppt-skill/assets/runtime.js"></script>
+<script>
+const deck = document.querySelector('.deck');
+const slides = deck ? deck.querySelectorAll('.slide') : document.querySelectorAll('.slide');
+let current = 0;
+function show(n) {
+  slides.forEach((s,i)=>s.classList.toggle('is-active',i===n));
+  slides.forEach((s,i)=>s.classList.toggle('is-prev',i<n));
+  const num = deck ? deck.querySelector('.slide-number') : null;
+  if(num) num.textContent = `${n+1} / ${slides.length}`;
+}
+document.addEventListener('keydown', e=>{
+  if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' '){e.preventDefault();show(Math.min(current+1,slides.length-1));current++;}
+  if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();show(Math.max(current-1,0));current--;}
+});
+document.addEventListener('click', e=>{
+  if(e.target.closest('.slide') && !e.target.closest('a')){
+    show(Math.min(current+1,slides.length-1));current++;
+  }
+});
+</script>
+</body>
+</html>

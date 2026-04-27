@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="0; url=pitch-deck/index.html">
+<title>Blue Bull Capital</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#06091c; color:#e8f0ff; font-family:'Inter','Noto Sans SC',sans-serif; display:flex; align-items:center; justify-content:center; min-height:100vh; flex-direction:column; gap:24px; }
+h1 { font-size:48px; font-weight:800; background:linear-gradient(135deg,#5ef2c6,#7aa2ff 50%,#c984ff); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+p { color:#b4c4e4; font-size:18px; }
+a { color:#5ef2c6; text-decoration:none; font-weight:600; font-size:20px; border:1px solid rgba(94,242,198,.3); padding:12px 32px; border-radius:99px; transition:all .3s; }
+a:hover { background:rgba(94,242,198,.1); }
+.cards { display:flex; gap:16px; flex-wrap:wrap; justify-content:center; max-width:900px; margin-top:16px; }
+.card { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); border-radius:20px; padding:24px 32px; text-align:center; min-width:200px; }
+.card h3 { font-size:15px; margin-bottom:6px; }
+.card p { font-size:12px; color:#6a7a9e; }
+.loading { font-size:14px; color:#6a7a9e; }
+</style>
+</head>
+<body>
+<h1>Blue Bull Capital</h1>
+<p>不良資產收購基金 I</p>
+<div class="cards">
+  <div class="card">
+    <h3>📊 Pitch Deck</h3>
+    <p>投資者演示文稿</p>
+  </div>
+  <div class="card">
+    <h3>🔬 Market Analysis</h3>
+    <p>市場深度分析</p>
+  </div>
+  <div class="card">
+    <h3>📋 Fund Structure</h3>
+    <p>結構研究</p>
+  </div>
+</div>
+<p style="margin-top:32px">點擊進入演示：</p>
+<a href="pitch-deck/index.html">📊 Pitch Deck — 投資者演示</a>
+<a href="market-analysis/index.html">📊 Market Analysis — 市場分析</a>
+<a href="fund-structure-research/index.html">📋 Fund Structure — 結構研究</a>
+<p class="loading">正在跳轉...</p>
+<script>setTimeout(()=>{window.location.href='pitch-deck/index.html';},1500);</script>
+</body>
+</html>
